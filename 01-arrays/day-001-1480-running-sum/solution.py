@@ -4,9 +4,6 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        sums = []
-        running_sum=0
-        for i in nums:
-            running_sum+=i
-            sums.append(running_sum)
-        return sums
+        for i in range(1,len(nums)):
+            nums[i]+=nums[i-1]
+        return nums
